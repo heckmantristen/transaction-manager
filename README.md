@@ -1,8 +1,6 @@
-# Vite & HeroUI Template
+# Tristen Heckman transaction-manager
 
-This is a template for creating applications using Vite and HeroUI (v2).
 
-[Try it on CodeSandbox](https://githubbox.com/heroui-inc/vite-template)
 
 ## Technologies Used
 
@@ -22,7 +20,6 @@ git clone https://github.com/heckmantristen/transaction-manager.git
 
 ### Install dependencies
 
-You can use one of them `npm`, `yarn`, `pnpm`, `bun`, Example using `npm`:
 
 ```bash
 npm install
@@ -35,6 +32,4 @@ npm run start
 ```
 
 
-## License
 
-Licensed under the [MIT license](https://github.com/heroui-inc/vite-template/blob/main/LICENSE).

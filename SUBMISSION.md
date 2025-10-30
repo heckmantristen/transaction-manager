@@ -1,6 +1,7 @@
 1. Setup Instructions 
     Option 1
-        - Pull repo
+        - Download Zip file off github
+        - Unzip file and cd into file
         - make sure to have node installed and run npm install 
         - run npm start
         - open http://localhost:5173/ in browser
